@@ -1,24 +1,14 @@
 # Home Assistant Ollama Motivational Quotes Integration
 
-[![GitHub Release][releases-shield]][releases]
-[![GitHub Activity][commits-shield]][commits]
-[![License][license-shield]](LICENSE)
-[![hacs][hacsbadge]][hacs]
-[![Community Forum][forum-shield]][forum]
+[![HACS Custom](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://github.com/hacs/integration)
+[![GitHub Release](https://img.shields.io/github/v/release/Exec468/homeassistant-ollama-motivational-quotes)](https://github.com/Exec468/homeassistant-ollama-motivational-quotes/releases/latest)
+[![GitHub Activity](https://img.shields.io/github/commit-activity/y/Exec468/homeassistant-ollama-motivational-quotes)](https://github.com/Exec468/homeassistant-ollama-motivational-quotes/commits/master)
 
 A powerful Home Assistant integration that generates personalized motivational quotes using Ollama LLM models. Transform your smart home into a source of daily inspiration!
 
 ![Motivational Quotes Card](images/card-preview-default.png)
 ![Motivational Quotes Card Expanded](images/card-preview-with-settings-and-status-info.png)
-[releases-shield]: https://img.shields.io/github/release/Exec468/homeassistant-ollama-motivational-quotes.svg?style=for-the-badge
-[releases]: https://github.com/Exec468/homeassistant-ollama-motivational-quotes/releases
-[commits-shield]: https://img.shields.io/github/commit-activity/y/Exec468/homeassistant-ollama-motivational-quotes.svg?style=for-the-badge
-[commits]: https://github.com/Exec468/homeassistant-ollama-motivational-quotes/commits/main
-[hacs]: https://github.com/hacs/integration
-[hacsbadge]: https://img.shields.io/badge/HACS-Custom-orange.svg?style=for-the-badge
-[forum-shield]: https://img.shields.io/badge/community-forum-brightgreen.svg?style=for-the-badge
-[forum]: https://community.home-assistant.io/
-[license-shield]: https://img.shields.io/github/license/Exec468/homeassistant-ollama-motivational-quotes.svg?style=for-the-badge
+
 
 ## Compatibility
 
