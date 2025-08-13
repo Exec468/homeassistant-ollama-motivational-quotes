@@ -1,0 +1,12 @@
+{
+  "domain": "motivational_quotes",
+  "name": "Motivational Quotes",
+  "documentation": "https://github.com/Exec468/homeassistant-ollama-motivational-quotes",
+  "dependencies": [],
+  "codeowners": ["@Exec468"],
+  "requirements": ["aiohttp>=3.8.0"],
+  "version": "1.0.0",
+  "iot_class": "local_polling",
+  "config_flow": true,
+  "integration_type": "device"
+}

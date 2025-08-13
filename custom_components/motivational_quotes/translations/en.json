@@ -1,0 +1,59 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Ollama Server Connection",
+        "description": "First, configure your Ollama server connection details.",
+        "data": {
+          "host": "Ollama Server Host",
+          "port": "Ollama Server Port"
+        }
+      },
+      "models": {
+        "title": "Model Selection & Settings",
+        "description": "Choose your default model and configure additional settings. Available models are fetched from your Ollama server.",
+        "data": {
+          "default_model": "Default Model",
+          "default_category": "Default Category",
+          "default_prompt": "Default Prompt (optional)",
+          "default_system_prompt": "System Prompt (optional)",
+          "default_context": "Context (optional)",
+          "default_formatting": "Formatting (optional)",
+          "refresh_interval": "Refresh Interval (seconds)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to Ollama server. Please check that Ollama is running and accessible.",
+      "cannot_fetch_models": "Failed to fetch available models from Ollama server. Please ensure Ollama is running and has models installed.",
+      "no_models_available": "No models found on Ollama server. Please install at least one model using 'ollama pull <model_name>'.",
+      "invalid_host": "Invalid host address",
+      "invalid_port": "Invalid port number",
+      "unknown": "Unexpected error occurred"
+    },
+    "abort": {
+      "already_configured": "Device is already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Motivational Quotes Options",
+        "description": "Configure additional options for the integration.",
+        "data": {
+          "refresh_interval": "Refresh Interval (seconds)",
+          "models": "Available Models",
+          "categories": "Available Categories"
+        }
+      }
+    }
+  },
+  "frontend": {
+    "card": {
+      "motivational-quote-card": {
+        "name": "Motivational Quote Card",
+        "description": "A card that displays motivational quotes with local LLM integration, model selection, and advanced prompt customization"
+      }
+    }
+  }
+}

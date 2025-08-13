@@ -1,0 +1,60 @@
+generate_quote:
+  name: Generate Motivational Quote
+  description: Generate a new motivational quote using the configured Ollama server
+  fields:
+    category:
+      name: Category
+      description: Quote category to generate
+      example: "Productivity & Focus"
+      selector:
+        select:
+          options:
+            - "Productivity & Focus"
+            - "Anti-Procrastination"
+            - "Humorous Motivation"
+            - "Leadership & Growth"
+            - "Resilience & Persistence"
+            - "Creative Inspiration"
+            - "Custom Prompt"
+    model:
+      name: Model
+      description: LLM model to use for generation
+      example: "llama3.2"
+      selector:
+        select:
+          options:
+            - "llama3.2"
+            - "qwen3:1.7b"
+    custom_prompt:
+      name: Custom Prompt
+      description: Custom prompt for quote generation (optional)
+      example: "Generate a quote about success"
+      selector:
+        text:
+          multiline: true
+    system_prompt:
+      name: System Prompt
+      description: System prompt to override default (optional)
+      example: "You are a motivational coach"
+      selector:
+        text:
+          multiline: true
+    context:
+      name: Context
+      description: Context prompt for quote generation (optional)
+      example: "Focus on workplace productivity"
+      selector:
+        text:
+          multiline: true
+    formatting:
+      name: Formatting
+      description: Formatting instructions for the quote (optional)
+      example: "Keep it under 30 words"
+      selector:
+        text:
+          multiline: true
+
+refresh_quote:
+  name: Refresh Motivational Quote
+  description: Refresh the current motivational quote
+  fields: {}
